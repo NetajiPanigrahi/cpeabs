@@ -384,7 +384,9 @@ int Get_Webconfig_URL( char *pString)
             else
             {
                 if (tempUrl != NULL)
+                {
                     CPEABS_FREE(tempUrl);
+                }
                 if (getWebcfgUrlFromEtcPartnerDefaults(WEBCFG_URL_PARAM, pString, MAX_BUFF_SIZE) != 0)
                 {
                     WebcfgError("Get_Webconfig_URL. Fallback to /etc/partners_defaults.json also failed\n");
@@ -449,7 +451,9 @@ int Get_Supplementary_URL( char *name, char *pString)
                 else
                 {
                     if (tempUrl != NULL)
+                    {
                         CPEABS_FREE(tempUrl);
+                    }
                     if (getWebcfgUrlFromEtcPartnerDefaults(WEBCFG_URL_PARAM, pString, MAX_BUFF_SIZE) != 0)
                     {
                         WebcfgError("Get_Webconfig_URL. Fallback to /etc/partners_defaults.json also failed\n");
